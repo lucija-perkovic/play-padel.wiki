@@ -1,8 +1,11 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljena stranica 4. Specifikacija zahtjeva sustava  | Ivan Šimunić | 3.11.2024 |
-|  0.2 | Napravljen predložak svih stranica | Ivan Šimunić | 9.11.2024. |
-|      |                       |         |            |
+|  0.1 | Napravljena stranica 4. Specifikacija zahtjeva sustava       | Ivan Šimunić | 3.11.2024.  |
+|  0.2 | Napravljen predložak svih stranica                           | Ivan Šimunić | 9.11.2024.  |
+|  0.3 | Napravljena stranica 1. Opis projektnog zadatka              | Ivan Šimunić | 12.11.2024. |
+|  0.4 | Napravljena stranica 2. Analiza zahtjeva                     | Ivan Šimunić | 12.11.2024. |
+|  0.5 | Dovršena stranica 4. Specifikacija zahtjeva sustava          | Ivan Šimunić | 13.11.2024. |
+
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
